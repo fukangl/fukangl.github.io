@@ -156,27 +156,28 @@ span.highlight {
 .research-previews figcaption { margin-top: 8px; line-height: 1.6; text-align: center; }
 .research-previews a:focus-visible { outline: 2px solid #1772d0; outline-offset: 4px; }
 .publications { border-spacing: 0 16px; }
-.publications .publication-featured { background: #f2f8f8; }
 .publications .publication-venue {
   display: block;
-  margin-bottom: 8px;
-  color: #16717a;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
 }
 .publications .publication-year {
-  color: #707070;
-  font-weight: 400;
-  letter-spacing: normal;
+  white-space: nowrap;
+}
+.publications .publication-keywords {
+  margin: 6px 0 0;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.6;
 }
 .publications .publication-title {
   display: block;
   color: #24292d;
   line-height: 1.4;
 }
-.publications .publication-title papertitle { font-size: 16px; }
+.publications .publication-title papertitle { font-size: 15px; }
 .publications .publication-authors {
   display: block;
   margin-top: 8px;
@@ -188,11 +189,6 @@ span.highlight {
 .publications .publication-authors strong { color: #30383d; font-size: inherit; }
 .publications .publication-title:is(:hover, :focus),
 .publications .publication-authors a:is(:hover, :focus) { color: #1772d0; }
-.publications .publication-contribution {
-  margin: 8px 0 6px;
-  color: #666;
-  line-height: 1.6;
-}
 .publications img,
 .publication-preview {
   display: block;
